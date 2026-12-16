@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and runtime configuration (never commit)
+.env
+.env.*
+admin_config.json
+
+# Local databases and user data (never commit)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Backups / archives / personal folders (never commit)
+*.rar
+*.zip
+*.7z
+Medical_System_BACKUP*/
+Index Manus/
+backup*/
+backups/
+
+# Logs
+*.log
+
+# Frontend build output / Vercel
+frontend/dist/
+frontend/.vercel/
+.vercel/
+node_modules/
